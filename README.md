@@ -83,3 +83,9 @@ Protect a ped from another resource without depending on this one:
 ```lua
 Entity(ped).state:set('sciNpcProtected', true, true)
 ```
+
+## Buy me a coffee
+
+If this resource helped your server, you can say thanks with a coffee in USDT, Litecoin or Bitcoin. No account needed.
+
+<a href="https://scidev.dev/coffee/"><img src="https://raw.githubusercontent.com/SciDev-Team/Sci-Rescue/main/assets/buy-me-a-coffee.png" width="201" alt="Buy me a coffee"></a>
